@@ -5,7 +5,7 @@ pipeline {
         DOCKER_CREDENTIALS_ID = 'roseaw-dockerhub'
         DOCKER_IMAGE = 'cithit/adamscd5'
         IMAGE_TAG = "final-build-${BUILD_NUMBER}"
-        GITHUB_URL = 'https://github.com/ColbyAdams12/225-final-project.git'
+        GITHUB_URL = 'https://github.com/ColbyAdams12/225-final.git'
         KUBECONFIG = credentials('adamscd5-225')
     }
 
