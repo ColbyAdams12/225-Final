@@ -6,7 +6,7 @@ def test_home():
     response = client.get("/")
 
     assert response.status_code == 200
-    assert b"Colby Adams' CIT 225 Final" in response.data
+    assert b"Colby Adams' CIT 225 Final Project" in response.data
 
 
 def test_health():
