@@ -6,10 +6,9 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return """
-    <h1>DevOps Final Project</h1>
+    <h1>Colby Adams' CIT 225 Final Project</h1>
     <h2>CI/CD Pipeline Demonstration</h2>
-    <p>Created by Colby Adams</p>
-    <p>Successfully deployed using Jenkins, Docker, and Kubernetes.</p>
+    <p>This is my final webpage!</p>
     """
 
 
